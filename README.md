@@ -142,6 +142,7 @@ In the past year, Multimodal Large Language Models (MLLMs) have demonstrated rem
 - CROSSGET: CROSS-GUIDED ENSEMBLE OF TOKENS FOR ACCELERATING VISION-LANGUAGE TRANSFORMERS. <ins>ICML, 2024</ins> [[Paper](https://arxiv.org/pdf/2305.17455)]
 - Matryoshka Query Transformer for Large Vision-Language Models. <ins>arxiv, 2024</ins> [[Paper](https://arxiv.org/pdf/2405.19315)]
 - Dynamic-LLaVA: Efficient Multimodal Large Language Models via Dynamic Vision-language Context Sparsification. <ins>ICLR, 2025</ins> [[Paper](https://arxiv.org/abs/2412.00876)]
+- LensVLM: Selective Context Expansion for Compressed Visual Representation of Text. <ins>NeurIPS, 2026</ins> [[Paper](https://arxiv.org/abs/2605.07019)] [[Code](https://github.com/apple-aiml-research/ml-lensvlm)]
 
 
 ##### Multi-Scale Information Fusion
